@@ -13,7 +13,7 @@ editor: visual
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-note appearance="minimal" icon="false"}
-Actuellement ATER au [Laboratoire de Mathématiques de Bretagne Atlantique](https://www.univ-brest.fr/laboratoire-mathematiques-bretagne-atlantique/fr) en **mathématiques appliquées pour le traitement du signal et de l’image**, je travaille sur la résolution de problèmes inverses en imagerie médicale.
+Actuellement Postdoctorant au [Laboratoire des Sciences du Numériques de Nantes](https://www.ls2n.fr/equipes/sims-signal-image-et-son/) au sein de l'équipe Signal IMage et Sons,  je travaille sur la résolution de problèmes inverses en imagerie médicale et séries temporelles lié au suivi épidémique. J'utilise des outils de modélisation statistique et d'optimisation convexe. 
 :::
 ::::
 
@@ -30,15 +30,15 @@ Actuellement ATER au [Laboratoire de Mathématiques de Bretagne Atlantique](http
 ::: {.callout-important icon="false"}
 ## Contact
 
-📨 : corentin.vazia\@univ-ubs.fr
+📨 : corentin.vazia\@ls2n.fr
 
-🔬 : LMBA UMR 6208 (Vannes), Université de Bretagne Sud.
+🔬 : Laboratoire des Sciences du Numériques de Nantes (LS2N), équipe Signal, IMages et Sons (SIMS)
 
-🧭 : Centre Yves Coppens, Campus de Tohannic, Vannes.
+🧭 : École Centrale de Nantes, batiment S, Nantes.
 :::
 ## [Publications]{style="text-decoration: underline;"}
 
--   *Material Decomposition in Photon-Counting Computed Tomography with Diffusion Models: Comparative Study and Hybridization with Variational Regularizers.*  C. Vazia, T. Dassow, A. Bousse, J. Froment, B. Vedel, F.Vermet, A. Perelli, J-P. Tasu, D. Visvikis. TRMPS, Prépublication, soumis. [Lien arXiv](https://arxiv.org/abs/2503.15383)
+-   *Material Decomposition in Photon-Counting Computed Tomography with Diffusion Models: Comparative Study and Hybridization with Variational Regularizers.*  C. Vazia, T. Dassow, A. Bousse, J. Froment, B. Vedel, F.Vermet, A. Perelli, J-P. Tasu, D. Visvikis. TRMPS. [Lien arXiv](https://arxiv.org/abs/2503.15383)
 
 -   *Spectral CT two-step and one-step material decomposition using diffusion posterior sampling.* C. Vazia, A. Bousse, B. Vedel, F. Vermet, Z. Wang, T. Dassow, J-P. Tasu, D. Visvikis, J. Froment. 2024 32nd European Signal Processing Conference (EUSIPCO). IEEE, (08/2024). (Oral) [Lien arXiv](https://arxiv.org/abs/2403.10183)
 
